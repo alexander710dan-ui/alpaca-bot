@@ -2348,3 +2348,10 @@
 2026-12-03 16:04:20    BUY EEM $1,608 -> target $5,118
 2026-12-03 16:04:20    BUY SPY $20,702 -> target $28,855
 2026-12-03 16:04:21  done.
+2026-12-03 16:26:49  data: 23 syms via alpaca, 0 via yahoo fallback
+2026-12-03 16:26:49  v12 | regime BULL | VIX 18.4 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.51 [volT 0.51] = gross 1.02
+2026-12-03 16:26:49    expert weights: core=0.25 trend2=0.50 tom=0.25
+2026-12-03 16:26:49    TARGET book (7 positions): SPY +36%, BIL +23%, EFA +12%, DBC +11%, QQQ +7%, EEM +6%, XLK +5%
+2026-12-03 16:26:50    moon sleeve holds $12,791 (ignored); core sizes on $80,570
+2026-12-03 16:26:50  equity $80,570 | current 7 core positions
+2026-12-03 16:26:50  done.
