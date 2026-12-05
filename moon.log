@@ -2942,3 +2942,4 @@
 2026-12-04 22:31:43    VIXREG: risk-on — hold TQQQ (VIX 18.5)
 2026-12-04 22:31:43  moon sleeve targets: SVXY 4.0%, TQQQ 10.0%
 2026-12-04 22:31:44  done.
+2026-12-05 00:50:37  ONCLOSE: outside the 15:00-15:50 ET window (19:50 ET) — skip (morning runs cover it)
