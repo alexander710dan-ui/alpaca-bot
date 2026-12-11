@@ -3048,3 +3048,10 @@
 2026-12-10 07:43:20  ONCLOSE: outside the 15:00-15:50 ET window (02:43 ET) — skip (morning runs cover it)
 2026-12-10 07:54:59  ONCLOSE: outside the 15:00-15:50 ET window (02:54 ET) — skip (morning runs cover it)
 2026-12-10 08:05:42  ONCLOSE: outside the 15:00-15:50 ET window (03:05 ET) — skip (morning runs cover it)
+2026-12-11 06:50:17    VRP: VIX3M/VIX = 0.985 (backwardation — CASH)
+2026-12-11 06:50:17    BURST: trigger quiet — cash (VIX 26.2 vs 10d 21.6)
+2026-12-11 06:50:17    VIXREG: gate closed — cash (VIX 26.2)
+2026-12-11 06:50:17  moon sleeve targets: ALL CASH (nothing trending)
+2026-12-11 06:50:18    skip close SVXY (stock market closed; crypto leg still trades)
+2026-12-11 06:50:18    skip close TQQQ (stock market closed; crypto leg still trades)
+2026-12-11 06:50:18  done.
