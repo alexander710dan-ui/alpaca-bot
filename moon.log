@@ -3055,3 +3055,10 @@
 2026-12-11 06:50:18    skip close SVXY (stock market closed; crypto leg still trades)
 2026-12-11 06:50:18    skip close TQQQ (stock market closed; crypto leg still trades)
 2026-12-11 06:50:18  done.
+2026-12-11 07:10:03    VRP: VIX3M/VIX = 0.985 (backwardation — CASH)
+2026-12-11 07:10:03    BURST: trigger quiet — cash (VIX 26.2 vs 10d 21.6)
+2026-12-11 07:10:03    VIXREG: gate closed — cash (VIX 26.2)
+2026-12-11 07:10:03  moon sleeve targets: ALL CASH (nothing trending)
+2026-12-11 07:10:04    skip close SVXY (stock market closed; crypto leg still trades)
+2026-12-11 07:10:04    skip close TQQQ (stock market closed; crypto leg still trades)
+2026-12-11 07:10:04  done.
