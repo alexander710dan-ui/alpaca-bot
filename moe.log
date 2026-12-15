@@ -2452,3 +2452,8 @@
 2026-12-12 07:27:36    expert weights: core=0.25 trend2=0.50 tom=0.25
 2026-12-12 07:27:36    TARGET book (7 positions): BIL +48%, EFA +12%, DBC +11%, SPY +10%, QQQ +7%, EEM +6%, XLK +5%
 2026-12-12 07:27:36  market closed (next 2026-12-14 09:30:00-05:00); no trades.
+2026-12-15 10:59:13  data: 23 syms via alpaca, 0 via yahoo fallback
+2026-12-15 10:59:14  v12 | regime BEAR | VIX 24.6 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.52 [volT 0.52] = gross 1.04
+2026-12-15 10:59:14    expert weights: core=0.25 trend2=0.50 tom=0.25
+2026-12-15 10:59:14    TARGET book (7 positions): BIL +48%, EFA +12%, DBC +11%, SPY +10%, QQQ +7%, EEM +6%, XLK +5%
+2026-12-15 10:59:14  market closed (next 2026-12-15 09:30:00-05:00); no trades.
