@@ -3171,3 +3171,4 @@
 2026-12-16 07:23:33  moon sleeve targets: SVXY 4.0%
 2026-12-16 07:23:35    skip close TQQQ (stock market closed; crypto leg still trades)
 2026-12-16 07:23:35  done.
+2026-12-16 08:28:04  ONCLOSE: outside the 15:00-15:50 ET window (03:28 ET) — skip (morning runs cover it)
