@@ -2529,3 +2529,12 @@
 2026-12-17 19:35:14    BUY BIL $3,697 -> target $37,486
 2026-12-17 19:35:14      BIL: same order already sent today (duplicate protection) — skipped
 2026-12-17 19:35:14  done.
+2026-12-18 18:22:40  data: 23 syms via alpaca, 0 via yahoo fallback
+2026-12-18 18:22:40  v12 | regime BEAR | VIX 20.4 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.49 [volT 0.49] = gross 0.98
+2026-12-18 18:22:40    expert weights: core=0.25 trend2=0.50 tom=0.25
+2026-12-18 18:22:40    TARGET book (7 positions): BIL +51%, EFA +11%, DBC +10%, SPY +10%, QQQ +6%, EEM +6%, XLK +5%
+2026-12-18 18:22:41    moon sleeve holds $3,567 (ignored); core sizes on $87,731
+2026-12-18 18:22:41  equity $87,731 | current 7 core positions
+2026-12-18 18:22:41    SELL DBC $1,505 -> target $9,124
+2026-12-18 18:22:41    BUY BIL $11,035 -> target $44,839
+2026-12-18 18:22:42  done.
