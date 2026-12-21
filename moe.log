@@ -2552,3 +2552,8 @@
 2026-12-18 19:34:06    moon sleeve holds $3,585 (ignored); core sizes on $87,720
 2026-12-18 19:34:06  equity $87,720 | current 7 core positions
 2026-12-18 19:34:06  done.
+2026-12-21 21:50:34  data: 23 syms via alpaca, 0 via yahoo fallback
+2026-12-21 21:50:35  v12 | regime BEAR | VIX 17.4 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.50 [volT 0.50] = gross 1.00
+2026-12-21 21:50:35    expert weights: core=0.25 trend2=0.50 tom=0.25
+2026-12-21 21:50:35    TARGET book (7 positions): BIL +50%, EFA +12%, DBC +11%, SPY +10%, QQQ +6%, EEM +6%, XLK +5%
+2026-12-21 21:50:36  market closed (next 2026-12-22 09:30:00-05:00); no trades.
