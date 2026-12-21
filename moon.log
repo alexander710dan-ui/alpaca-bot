@@ -3266,3 +3266,8 @@
 2026-12-20 19:21:13    VIXREG: gate closed — cash (VIX 17.4)
 2026-12-20 19:21:13  moon sleeve targets: SVXY 4.0%
 2026-12-20 19:21:14  done.
+2026-12-21 21:52:19    VRP: VIX3M/VIX = 1.167 (contango — sell vol)
+2026-12-21 21:52:19    BURST: trigger quiet — cash (VIX 17.4 vs 10d 22.7)
+2026-12-21 21:52:19    VIXREG: gate closed — cash (VIX 17.4)
+2026-12-21 21:52:19  moon sleeve targets: SVXY 4.0%
+2026-12-21 21:52:21  done.
