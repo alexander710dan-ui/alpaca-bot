@@ -3300,3 +3300,4 @@
 2026-12-22 20:52:15    VIXREG: gate closed — cash (VIX 17.0)
 2026-12-22 20:52:15  moon sleeve targets: SVXY 4.0%
 2026-12-22 20:52:16  done.
+2026-12-22 22:56:04  ONCLOSE: outside the 15:00-15:50 ET window (17:56 ET) — skip (morning runs cover it)
