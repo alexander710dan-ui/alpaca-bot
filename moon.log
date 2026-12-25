@@ -3361,3 +3361,4 @@
 2026-12-25 20:35:28    skip buy TQQQ (stock market closed; crypto leg still trades)
 2026-12-25 20:35:28  done.
 2026-12-25 22:44:25  ONCLOSE: outside the 15:00-15:50 ET window (17:44 ET) — skip (morning runs cover it)
+2026-12-25 23:04:27  ONCLOSE: outside the 15:00-15:50 ET window (18:04 ET) — skip (morning runs cover it)
