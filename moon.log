@@ -3364,3 +3364,9 @@
 2026-12-25 23:04:27  ONCLOSE: outside the 15:00-15:50 ET window (18:04 ET) — skip (morning runs cover it)
 2026-12-25 23:12:10  ONCLOSE: outside the 15:00-15:50 ET window (18:12 ET) — skip (morning runs cover it)
 2026-12-25 23:20:11  ONCLOSE: outside the 15:00-15:50 ET window (18:20 ET) — skip (morning runs cover it)
+2026-12-26 18:28:44    VRP: VIX3M/VIX = 1.262 (contango — sell vol)
+2026-12-26 18:28:45    BURST: trigger quiet — cash (VIX 14.8 vs 10d 20.0)
+2026-12-26 18:28:45    VIXREG: risk-on — hold TQQQ (VIX 14.8)
+2026-12-26 18:28:45  moon sleeve targets: SVXY 4.0%, TQQQ 10.0%
+2026-12-26 18:28:47    skip buy TQQQ (stock market closed; crypto leg still trades)
+2026-12-26 18:28:47  done.
