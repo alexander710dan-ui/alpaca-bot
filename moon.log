@@ -3382,3 +3382,9 @@
 2026-12-26 19:26:13  moon sleeve targets: SVXY 4.0%, TQQQ 10.0%
 2026-12-26 19:26:14    skip buy TQQQ (stock market closed; crypto leg still trades)
 2026-12-26 19:26:14  done.
+2026-12-27 18:36:53    VRP: VIX3M/VIX = 1.262 (contango — sell vol)
+2026-12-27 18:36:53    BURST: trigger quiet — cash (VIX 14.8 vs 10d 20.0)
+2026-12-27 18:36:54    VIXREG: risk-on — hold TQQQ (VIX 14.8)
+2026-12-27 18:36:54  moon sleeve targets: SVXY 4.0%, TQQQ 10.0%
+2026-12-27 18:36:55    skip buy TQQQ (stock market closed; crypto leg still trades)
+2026-12-27 18:36:55  done.
