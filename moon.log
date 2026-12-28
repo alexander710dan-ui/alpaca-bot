@@ -3408,3 +3408,11 @@
 2026-12-28 23:32:35    FROZEN this run (data outage — positions untouched): ['SOXL', 'SVXY', 'TQQQ', 'UPRO']
 2026-12-28 23:32:35  moon sleeve targets: ALL CASH (nothing trending)
 2026-12-28 23:32:36  done.
+2026-12-28 23:51:49    TQQQ: no fresh data — FROZEN (position untouched)
+2026-12-28 23:51:49    SOXL: no fresh data — FROZEN (position untouched)
+2026-12-28 23:51:49    VRP: VIX data missing/stale — FROZEN
+2026-12-28 23:51:50    BURST: QQQ data missing/stale — FROZEN
+2026-12-28 23:51:50    VIXREG: data missing/stale — FROZEN
+2026-12-28 23:51:50    FROZEN this run (data outage — positions untouched): ['SOXL', 'SVXY', 'TQQQ', 'UPRO']
+2026-12-28 23:51:50  moon sleeve targets: ALL CASH (nothing trending)
+2026-12-28 23:51:50  done.
