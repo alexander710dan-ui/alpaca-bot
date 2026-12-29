@@ -3416,3 +3416,9 @@
 2026-12-28 23:51:50    FROZEN this run (data outage — positions untouched): ['SOXL', 'SVXY', 'TQQQ', 'UPRO']
 2026-12-28 23:51:50  moon sleeve targets: ALL CASH (nothing trending)
 2026-12-28 23:51:50  done.
+2026-12-29 00:12:45    VRP: VIX3M/VIX = 1.183 (contango — sell vol)
+2026-12-29 00:12:45    BURST: trigger quiet — cash (VIX 15.4 vs 10d 19.2)
+2026-12-29 00:12:46    VIXREG: risk-on — hold TQQQ (VIX 15.4)
+2026-12-29 00:12:46  moon sleeve targets: SVXY 4.0%, TQQQ 10.0%
+2026-12-29 00:12:46    skip buy TQQQ (stock market closed; crypto leg still trades)
+2026-12-29 00:12:46  done.
