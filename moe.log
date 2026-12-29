@@ -2667,3 +2667,8 @@
 2026-12-29 20:57:32    BUY QQQ $1,496 -> target $7,381
 2026-12-29 20:57:32    BUY SPY $30,815 -> target $40,069
 2026-12-29 20:57:32  done.
+2026-12-29 21:08:35  data: 23 syms via alpaca, 0 via yahoo fallback
+2026-12-29 21:08:35  v12 | regime BULL | VIX 15.4 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.65 [volT 0.65] = gross 1.31
+2026-12-29 21:08:35    expert weights: core=0.25 trend2=0.50 tom=0.25
+2026-12-29 21:08:35    TARGET book (6 positions): SPY +46%, EFA +15%, DBC +14%, QQQ +8%, EEM +8%, XLK +7%
+2026-12-29 21:08:36  market closed (next 2026-12-30 09:30:00-05:00); no trades.
