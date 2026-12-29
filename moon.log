@@ -3437,3 +3437,8 @@
 2026-12-29 21:18:59    VIXREG: risk-on — hold TQQQ (VIX 15.4)
 2026-12-29 21:18:59  moon sleeve targets: SVXY 4.0%, TQQQ 10.0%
 2026-12-29 21:19:00  done.
+2026-12-29 21:50:43    VRP: VIX3M/VIX = 1.183 (contango — sell vol)
+2026-12-29 21:50:44    BURST: trigger quiet — cash (VIX 15.4 vs 10d 19.2)
+2026-12-29 21:50:44    VIXREG: risk-on — hold TQQQ (VIX 15.4)
+2026-12-29 21:50:44  moon sleeve targets: SVXY 4.0%, TQQQ 10.0%
+2026-12-29 21:50:45  done.
