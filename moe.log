@@ -2655,3 +2655,15 @@
 2026-12-29 00:06:36    expert weights: core=0.25 trend2=0.50 tom=0.25
 2026-12-29 00:06:36    TARGET book (6 positions): SPY +46%, EFA +15%, DBC +14%, QQQ +8%, EEM +8%, XLK +7%
 2026-12-29 00:06:37  market closed (next 2026-12-29 09:30:00-05:00); no trades.
+2026-12-29 20:57:30  data: 23 syms via alpaca, 0 via yahoo fallback
+2026-12-29 20:57:30  v12 | regime BULL | VIX 15.4 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.65 [volT 0.65] = gross 1.31
+2026-12-29 20:57:30    expert weights: core=0.25 trend2=0.50 tom=0.25
+2026-12-29 20:57:30    TARGET book (6 positions): SPY +46%, EFA +15%, DBC +14%, QQQ +8%, EEM +8%, XLK +7%
+2026-12-29 20:57:31    moon sleeve holds $3,753 (ignored); core sizes on $87,448
+2026-12-29 20:57:31  equity $87,448 | current 7 core positions
+2026-12-29 20:57:31    CLOSE BIL ($41,975)
+2026-12-29 20:57:32    BUY DBC $3,482 -> target $12,164
+2026-12-29 20:57:32    BUY EFA $2,541 -> target $13,283
+2026-12-29 20:57:32    BUY QQQ $1,496 -> target $7,381
+2026-12-29 20:57:32    BUY SPY $30,815 -> target $40,069
+2026-12-29 20:57:32  done.
