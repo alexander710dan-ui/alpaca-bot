@@ -2694,3 +2694,8 @@
 2026-12-30 20:40:17    BUY SPY $4,173 -> target $40,750
 2026-12-30 20:40:17    BUY XLK $1,321 -> target $5,877
 2026-12-30 20:40:17  done.
+2026-12-30 21:06:41  data: 23 syms via alpaca, 0 via yahoo fallback
+2026-12-30 21:06:41  v12 | regime BEAR | VIX 15.6 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.67 [volT 0.67] = gross 1.34
+2026-12-30 21:06:41    expert weights: core=0.25 trend2=0.50 tom=0.25
+2026-12-30 21:06:41    TARGET book (6 positions): SPY +47%, EFA +16%, DBC +14%, QQQ +9%, EEM +8%, XLK +7%
+2026-12-30 21:06:42  market closed (next 2026-12-31 09:30:00-05:00); no trades.
