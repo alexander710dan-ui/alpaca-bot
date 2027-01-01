@@ -2728,3 +2728,8 @@
 2027-01-01 21:15:30    expert weights: core=0.25 trend2=0.50 tom=0.25
 2027-01-01 21:15:30    TARGET book (6 positions): SPY +50%, EFA +16%, DBC +15%, QQQ +9%, EEM +9%, XLK +7%
 2027-01-01 21:15:31  market closed (next 2027-01-04 09:30:00-05:00); no trades.
+2027-01-01 21:37:28  data: 23 syms via alpaca, 0 via yahoo fallback
+2027-01-01 21:37:28  v12 | regime BEAR | VIX 17.7 | expo 1.00 x vol 1.00 x lev 2 x overlay 0.71 [volT 0.71] = gross 1.41
+2027-01-01 21:37:28    expert weights: core=0.25 trend2=0.50 tom=0.25
+2027-01-01 21:37:28    TARGET book (6 positions): SPY +50%, EFA +16%, DBC +15%, QQQ +9%, EEM +9%, XLK +7%
+2027-01-01 21:37:29  market closed (next 2027-01-04 09:30:00-05:00); no trades.
